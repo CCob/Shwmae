@@ -5,8 +5,9 @@ using System.Linq;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
-using NtApiDotNet;
+using NtCoreLib;
 using DPAPI;
+using NtCoreLib.Security.Authorization;
 
 namespace Shwmae.Vault {
 
@@ -17,7 +18,7 @@ namespace Shwmae.Vault {
 
         public byte[] ProtectorKey { get; private set; } 
 
-        public BioCredential(byte[] data) : base(data) {            
+        public BioCredential(byte[] data) : base(data) {
             var reader = new BinaryReader(new MemoryStream(Encoding.Unicode.GetString(Authenticator, 0, Authenticator.Length).FromHex()));
             var magic = reader.ReadUInt32();
             var version = reader.ReadUInt32();

@@ -13,24 +13,28 @@ using Asn1;
 using DPAPI;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Serialization;
-using NLog;
 using Shwmae.Fido2;
-using Shwmae.Ngc.Keys;
+using Shwmae.Ngc.ESS;
+using Shwmae.Ngc.ESS.Authentication;
+using Shwmae.Ngc.Interface;
+using Shwmae.Ngc.Interface.Keys;
+using Shwmae.Ngc.Interface.Protectors;
+using Shwmae.Ngc.Original.Keys;
 using Shwmae.Vault;
 
 namespace Shwmae {
     public class WebAuthnHttpListener {
 
-        ILogger log = LogManager.GetCurrentClassLogger();
         private HttpListener listener;
         const int DefaultTimeout = 60 * 5; // 5 mins (in seconds)
         TaskCompletionSource<string> source = new TaskCompletionSource<string>();
         Dictionary<Regex, Func<HttpListenerRequest, HttpListenerResponse, Task>> handlers;
         int port;
-        public IEnumerable<Ngc.NgcContainer> Containers;
+        public IEnumerable<NgcContainerGeneric> Containers;
         public DecryptedCredential[] DecryptedCredentials;
-        public string PIN;
+        public BaseOptions BaseOptions;
         public IMasterKeyProvider MasterKeyProvider;
+        internal IProtectorAuthenticator ProtectorAuthenticator;
         static readonly char[] padding = { '=' };
 
         public WebAuthnHttpListener(int port) {
@@ -45,7 +49,6 @@ namespace Shwmae {
             listener = new HttpListener();
             listener.Prefixes.Add("http://*:" + port.ToString() + "/shwmae/"); 
             listener.Start();
-            log.Info($"HTTP server listening on port {port}");
             Receive();
         }
 
@@ -77,9 +80,10 @@ namespace Shwmae {
 
             using (var ctx = Utils.Impersonate("Ngc")) {
                 var passKeys = Containers
-                    .SelectMany(c => c.Keys.OfType<NgcPassKey>());
+                    .SelectMany(c => c.Keys.OfType<IPassKey>())
+                    .Where(key => key.CredentialId?.Length > 0);
                     
-                foreach (NgcPassKey passKey in passKeys) {
+                foreach (var passKey in passKeys) {
 
                     var passKeyObj = (dynamic)new ExpandoObject();
 
@@ -112,6 +116,9 @@ namespace Shwmae {
 
             var assertionRequest = assertionRequestObj.options;
             var origin = assertionRequestObj.origin.ToString();
+            var selectedCredentialId = assertionRequestObj.credentialId == null
+                ? null
+                : assertionRequestObj.credentialId.ToString();
 
             if (assertionRequest.publicKey != null) {
 
@@ -121,22 +128,37 @@ namespace Shwmae {
 
                 using (var ctx = Utils.Impersonate("Ngc")) {
                     var fidoContainers = Containers
-                        .Where(c => c.Keys.Any(k => k is NgcPassKey pk && pk.RpId == rpId));
+                        .Where(c => c.Keys.OfType<IPassKey>().Any(pk =>
+                            string.Equals(pk.RpId, rpId, StringComparison.OrdinalIgnoreCase) &&
+                            pk.CredentialId?.Length > 0 &&
+                            (selectedCredentialId == null ||
+                                Utils.Base64Url(pk.CredentialId) == selectedCredentialId)));
                                          
                     if (fidoContainers.Any()) {
                         
                         foreach (var fidoContainer in fidoContainers) {
 
-                            var protector = fidoContainer.GetFirstDecryptedProtector(PIN, DecryptedCredentials, MasterKeyProvider);
+                            var protector = AuthenticateContainer(fidoContainer);
 
                             if (protector != null) {
-                                var keys = fidoContainer.Keys.Where(k => k is NgcPassKey pk && pk.RpId == rpId);
+                                var keys = fidoContainer.Keys.OfType<IPassKey>()
+                                    .Where(key => string.Equals(key.RpId, rpId, StringComparison.OrdinalIgnoreCase) &&
+                                        key.CredentialId?.Length > 0)
+                                    .Where(key => selectedCredentialId == null ||
+                                        Utils.Base64Url(key.CredentialId) == selectedCredentialId);
 
-                                //TOOD: Support RS256 assertions, currently we assume the key is ECDSA256
-                                foreach (NgcPassKey key in keys) {
-                                    var assertion = key.SignAssertion(Convert.FromBase64String(assertionRequest.publicKey.challenge.ToString()), origin, protector, MasterKeyProvider);
-                                    signedAssertions.Add(assertion);
-                                    Console.WriteLine($"[+] Created WebAuthn assertion for RpId {rpId} with user id {key.UserName} under Windows account {fidoContainer.Sid.Name}");
+                                foreach (var key in keys) {
+                                    try {
+                                        var assertion = key.SignAssertion(
+                                            Utils.Base64Url(assertionRequest.publicKey.challenge.ToString()),
+                                            origin);
+                                        signedAssertions.Add(assertion);
+                                        Console.WriteLine($"[+] Created WebAuthn assertion for RpId {rpId} with user id {key.UserName} under Windows account {fidoContainer.Sid.Name}");
+                                    } catch (Exception exception) {
+                                        Console.WriteLine($"[!] Failed to create WebAuthn assertion for {key.UserName}: {exception.Message}");
+                                        if (BaseOptions?.Verbose == true)
+                                            Console.WriteLine(exception);
+                                    }
                                 }
 
                             } else {
@@ -161,6 +183,14 @@ namespace Shwmae {
             await response.OutputStream.WriteAsync(responseBody,0, responseBody.Length);                           
         }
 
+        INgcProtector AuthenticateContainer(NgcContainerGeneric container) {
+            if (container is NgcContainerESS essContainer &&
+                container.Options.NgcIsoClient != null) {
+                return essContainer.GetFirstDecryptedProtector(ProtectorAuthenticator);
+            }
+            return container.GetFirstDecryptedProtector();
+        }
+
         void Receive() {
             listener.BeginGetContext(new AsyncCallback(ListenerCallback), listener);
         }
@@ -176,8 +206,8 @@ namespace Shwmae {
                 response.AppendHeader("Access-Control-Allow-Methods", "*");
                 response.AppendHeader("Access-Control-Allow-Headers", "content-type");
 
-                // do something with the request
-                log.Debug($"{request.HttpMethod} {request.Url.PathAndQuery}");
+                if (BaseOptions?.Verbose == true)
+                    Console.WriteLine($"[=] {request.HttpMethod} {request.Url.PathAndQuery}");
                 response.ContentLength64 = 0;
 
                 if (request.HttpMethod == "OPTIONS" && handlers.Any(kvp => kvp.Key.Match(request.Url.PathAndQuery).Success)) {

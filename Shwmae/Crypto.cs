@@ -2,15 +2,13 @@
 using System;
 using System.Security.Cryptography;
 using System.Text;
-using System.Reflection;
 using Microsoft.Win32.SafeHandles;
 using System.IO;
 using System.Linq;
 using PBKDF2;
-using NtApiDotNet;
-using NtApiDotNet.Utilities.Security;
 using DPAPI;
 using Shwmae.Ngc;
+using NtCoreLib.Utilities.Security.Cryptography;
 
 namespace Shwmae {
     public class Crypto {

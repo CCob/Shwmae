@@ -5,6 +5,8 @@ VisualStudioVersion = 17.8.34330.188
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shwmae", "Shwmae.csproj", "{5D3EF551-3D1F-468E-A75B-764F436D577D}"
 EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "ShwmaeHook", "..\ShwmaeHook\ShwmaeHook.vcxproj", "{4AC0B7B5-EE2E-493A-82A4-A452A01CAFC3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{5D3EF551-3D1F-468E-A75B-764F436D577D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5D3EF551-3D1F-468E-A75B-764F436D577D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5D3EF551-3D1F-468E-A75B-764F436D577D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AC0B7B5-EE2E-493A-82A4-A452A01CAFC3}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{4AC0B7B5-EE2E-493A-82A4-A452A01CAFC3}.Debug|Any CPU.Build.0 = Debug|x64
+		{4AC0B7B5-EE2E-493A-82A4-A452A01CAFC3}.Release|Any CPU.ActiveCfg = Release|x64
+		{4AC0B7B5-EE2E-493A-82A4-A452A01CAFC3}.Release|Any CPU.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -1,0 +1,2198 @@
+﻿{
+    "Abis":  [
+                 {
+                     "Versions":  [
+                                      "10.0.17763.1075",
+                                      "10.0.17763.2989"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoCreateBuffer":  7,
+                                        "s_NgcIsoImportData":  8,
+                                        "s_NgcIsoContainerImportBuffer":  9,
+                                        "s_NgcIsoContainerOpenBuffer":  10,
+                                        "s_NgcIsoExportData":  11,
+                                        "s_NgcIsoCloseBuffer":  12,
+                                        "s_NgcIsoAddProtector":  13,
+                                        "s_NgcIsoRemoveProtector":  14,
+                                        "s_NgcIsoAuthenticateProtector":  15,
+                                        "s_NgcIsoCreateSoftwareKey":  16,
+                                        "s_NgcIsoCreateTpmKey":  17,
+                                        "s_NgcIsoFinalizeTpmKey":  18,
+                                        "s_NgcIsoPregenTpmKey":  19,
+                                        "s_NgcIsoFinalizePregenTpmKey":  20,
+                                        "s_NgcIsoClaimPregenKey":  21,
+                                        "s_NgcIsoImportRsaKey":  22,
+                                        "s_NgcIsoSignHash":  23,
+                                        "s_NgcIsoDecryptData":  24,
+                                        "s_NgcIsoCreateClaim":  25,
+                                        "s_NgcIsoIsTicketCacheEmpty":  26,
+                                        "s_NgcIsoIsTicketAuthenticated":  27,
+                                        "s_NgcIsoDuplicateTicket":  28,
+                                        "s_NgcIsoReleaseTicket":  29,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  30,
+                                        "s_NgcIsoReleaseAllTickets":  31,
+                                        "s_NgcIsoGetAuthorizationNonce":  32,
+                                        "s_NgcIsoInitializeTpm":  33,
+                                        "s_NgcIsoTerminate":  34
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.19041.423",
+                                      "10.0.19041.3570",
+                                      "10.0.19041.3693",
+                                      "10.0.19041.3996",
+                                      "10.0.19041.5369",
+                                      "10.0.19041.5553"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoCreateBuffer":  7,
+                                        "s_NgcIsoImportData":  8,
+                                        "s_NgcIsoContainerImportBuffer":  9,
+                                        "s_NgcIsoContainerOpenBuffer":  10,
+                                        "s_NgcIsoExportData":  11,
+                                        "s_NgcIsoCloseBuffer":  12,
+                                        "s_NgcIsoAddProtector":  13,
+                                        "s_NgcIsoRemoveProtector":  14,
+                                        "s_NgcIsoAuthenticateProtector":  15,
+                                        "s_NgcIsoCreateSoftwareKey":  16,
+                                        "s_NgcIsoCreateTpmKey":  17,
+                                        "s_NgcIsoFinalizeTpmKey":  18,
+                                        "s_NgcIsoPregenTpmKey":  19,
+                                        "s_NgcIsoFinalizePregenTpmKey":  20,
+                                        "s_NgcIsoClaimPregenKey":  21,
+                                        "s_NgcIsoSerializePregenKey":  22,
+                                        "s_NgcIsoDeserializePregenKey":  23,
+                                        "s_NgcIsoImportRsaKey":  24,
+                                        "s_NgcIsoSignHash":  25,
+                                        "s_NgcIsoDecryptData":  26,
+                                        "s_NgcIsoCreateClaim":  27,
+                                        "s_NgcIsoIsTicketCacheEmpty":  28,
+                                        "s_NgcIsoIsTicketAuthenticated":  29,
+                                        "s_NgcIsoDuplicateTicket":  30,
+                                        "s_NgcIsoReleaseTicket":  31,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  32,
+                                        "s_NgcIsoReleaseAllTickets":  33,
+                                        "s_NgcIsoGetAuthorizationNonce":  34,
+                                        "s_NgcIsoInitializeTpm":  35,
+                                        "s_NgcIsoInitializeTpmCounterStore":  36,
+                                        "s_NgcIsoExportTpmCounterStore":  37,
+                                        "s_NgcIsoTerminate":  38
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.19041.7548",
+                                      "10.0.19041.7663",
+                                      "10.0.19041.7725",
+                                      "10.0.19041.7811"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoCreateBuffer":  7,
+                                        "s_NgcIsoImportData":  8,
+                                        "s_NgcIsoContainerImportBuffer":  9,
+                                        "s_NgcIsoContainerOpenBuffer":  10,
+                                        "s_NgcIsoExportData":  11,
+                                        "s_NgcIsoCloseBuffer":  12,
+                                        "s_NgcIsoAddProtector":  13,
+                                        "s_NgcIsoRemoveProtector":  14,
+                                        "s_NgcIsoAuthenticateProtector":  15,
+                                        "s_NgcIsoCreateSoftwareKey":  16,
+                                        "s_NgcIsoCreateTpmKey":  17,
+                                        "s_NgcIsoFinalizeTpmKey":  18,
+                                        "s_NgcIsoPregenTpmKey":  19,
+                                        "s_NgcIsoFinalizePregenTpmKey":  20,
+                                        "s_NgcIsoClaimPregenKey":  21,
+                                        "s_NgcIsoSerializePregenKey":  22,
+                                        "s_NgcIsoDeserializePregenKey":  23,
+                                        "s_NgcIsoImportRsaKey":  24,
+                                        "s_NgcIsoGetUpdatedKey":  25,
+                                        "s_NgcIsoGetPublicKey":  26,
+                                        "s_NgcIsoGetTpmKspKeyName":  27,
+                                        "s_NgcIsoSignHash":  28,
+                                        "s_NgcIsoDecryptData":  29,
+                                        "s_NgcIsoCreateClaim":  30,
+                                        "s_NgcIsoIsTicketCacheEmpty":  31,
+                                        "s_NgcIsoIsTicketAuthenticated":  32,
+                                        "s_NgcIsoDuplicateTicket":  33,
+                                        "s_NgcIsoReleaseTicket":  34,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  35,
+                                        "s_NgcIsoReleaseAllTickets":  36,
+                                        "s_NgcIsoGetAuthorizationNonce":  37,
+                                        "s_NgcIsoInitializeTpm":  38,
+                                        "s_NgcIsoInitializeTpmCounterStore":  39,
+                                        "s_NgcIsoExportTpmCounterStore":  40,
+                                        "s_NgcIsoTerminate":  41
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.22621.4541"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoCreateBuffer":  7,
+                                        "s_NgcIsoImportData":  8,
+                                        "s_NgcIsoContainerImportBuffer":  9,
+                                        "s_NgcIsoContainerOpenBuffer":  10,
+                                        "s_NgcIsoExportData":  11,
+                                        "s_NgcIsoCloseBuffer":  12,
+                                        "s_NgcIsoAddProtector":  13,
+                                        "s_NgcIsoRemoveProtector":  14,
+                                        "s_NgcIsoAuthenticateProtector":  15,
+                                        "s_NgcIsoCreateSoftwareKey":  16,
+                                        "s_NgcIsoCreateTpmKey":  17,
+                                        "s_NgcIsoFinalizeTpmKey":  18,
+                                        "s_NgcIsoPregenTpmKey":  19,
+                                        "s_NgcIsoFinalizePregenTpmKey":  20,
+                                        "s_NgcIsoClaimPregenKey":  21,
+                                        "s_NgcIsoSerializePregenKey":  22,
+                                        "s_NgcIsoDeserializePregenKey":  23,
+                                        "s_NgcIsoImportRsaKey":  24,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  25,
+                                        "s_NgcIsoSignHash":  26,
+                                        "s_NgcIsoDecryptData":  27,
+                                        "s_NgcIsoSecretAgreement":  28,
+                                        "s_NgcIsoDeriveKey":  29,
+                                        "s_NgcIsoFreeSecret":  30,
+                                        "s_NgcIsoCreateClaim":  31,
+                                        "s_NgcIsoCreatePasskey":  32,
+                                        "s_NgcIsoDeletePasskey":  33,
+                                        "s_NgcIsoPasskeyGetAssertion":  34,
+                                        "s_NgcIsoGetFilteredCredentials":  35,
+                                        "s_NgcIsoNewRecoveryBlob":  36,
+                                        "s_NgcIsoAddFidoHmacProtector":  37,
+                                        "s_NgcIsoAddPcProtector":  38,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  39,
+                                        "s_NgcIsoGetPasskey":  40,
+                                        "s_NgcIsoSavePasskey":  41,
+                                        "s_NgcIsoRemovePasskey":  42,
+                                        "s_NgcIsoGetPasskeyIds":  43,
+                                        "s_NgcIsoGetPasskeyList":  44,
+                                        "s_NgcIsoSavePasskeyList":  45,
+                                        "s_TestNgcIsoEncryptData":  46,
+                                        "s_TestNgcIsoDecryptData":  47,
+                                        "s_NgcIsoIsTicketCacheEmpty":  48,
+                                        "s_NgcIsoIsTicketAuthenticated":  49,
+                                        "s_NgcIsoDuplicateTicket":  50,
+                                        "s_NgcIsoReleaseTicket":  51,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  52,
+                                        "s_NgcIsoReleaseAllTickets":  53,
+                                        "s_NgcIsoGetAuthorizationNonce":  54,
+                                        "s_NgcIsoInitializeTpm":  55,
+                                        "s_NgcIsoInitializeTpmCounterStore":  56,
+                                        "s_NgcIsoExportTpmCounterStore":  57,
+                                        "s_NgcIsoSetVelocity":  58,
+                                        "s_NgcIsoTestVelocityProxy":  59,
+                                        "s_NgcIsoTerminate":  60
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.22621.5124"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoCreateBuffer":  7,
+                                        "s_NgcIsoImportData":  8,
+                                        "s_NgcIsoContainerImportBuffer":  9,
+                                        "s_NgcIsoContainerOpenBuffer":  10,
+                                        "s_NgcIsoExportData":  11,
+                                        "s_NgcIsoCloseBuffer":  12,
+                                        "s_NgcIsoAddProtector":  13,
+                                        "s_NgcIsoRemoveProtector":  14,
+                                        "s_NgcIsoAuthenticateProtector":  15,
+                                        "s_NgcIsoCreateSoftwareKey":  16,
+                                        "s_NgcIsoCreateTpmKey":  17,
+                                        "s_NgcIsoFinalizeTpmKey":  18,
+                                        "s_NgcIsoPregenTpmKey":  19,
+                                        "s_NgcIsoFinalizePregenTpmKey":  20,
+                                        "s_NgcIsoClaimPregenKey":  21,
+                                        "s_NgcIsoSerializePregenKey":  22,
+                                        "s_NgcIsoDeserializePregenKey":  23,
+                                        "s_NgcIsoImportRsaKey":  24,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  25,
+                                        "s_NgcIsoSignHash":  26,
+                                        "s_NgcIsoDecryptData":  27,
+                                        "s_NgcIsoSecretAgreement":  28,
+                                        "s_NgcIsoDeriveKey":  29,
+                                        "s_NgcIsoFreeSecret":  30,
+                                        "s_NgcIsoCreateClaim":  31,
+                                        "s_NgcIsoCreatePasskey":  32,
+                                        "s_NgcIsoDeletePasskey":  33,
+                                        "s_NgcIsoPasskeyGetAssertion":  34,
+                                        "s_NgcIsoGetFilteredCredentials":  35,
+                                        "s_NgcIsoNewRecoveryBlob":  36,
+                                        "s_NgcIsoAddFidoHmacProtector":  37,
+                                        "s_NgcIsoAddPcProtector":  38,
+                                        "s_NgcIsoDeleteProtector":  39,
+                                        "s_NgcIsoCreateScenarioKeys":  40,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  41,
+                                        "s_NgcIsoGetPasskey":  42,
+                                        "s_NgcIsoSavePasskey":  43,
+                                        "s_NgcIsoRemovePasskey":  44,
+                                        "s_NgcIsoGetPasskeyIds":  45,
+                                        "s_NgcIsoGetPasskeyList":  46,
+                                        "s_NgcIsoSavePasskeyList":  47,
+                                        "s_NgcIsoClearPasskeys":  48,
+                                        "s_TestNgcIsoEncryptData":  49,
+                                        "s_TestNgcIsoDecryptData":  50,
+                                        "s_NgcIsoIsTicketCacheEmpty":  51,
+                                        "s_NgcIsoIsTicketAuthenticated":  52,
+                                        "s_NgcIsoDuplicateTicket":  53,
+                                        "s_NgcIsoReleaseTicket":  54,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  55,
+                                        "s_NgcIsoReleaseAllTickets":  56,
+                                        "s_NgcIsoGetAuthorizationNonce":  57,
+                                        "s_NgcIsoInitializeTpm":  58,
+                                        "s_NgcIsoInitializeTpmCounterStore":  59,
+                                        "s_NgcIsoExportTpmCounterStore":  60,
+                                        "s_NgcIsoSetVelocity":  61,
+                                        "s_NgcIsoTestVelocityProxy":  62,
+                                        "s_NgcIsoTerminate":  63
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.712",
+                                      "10.0.26100.1150"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  7,
+                                        "s_NgcIsoCreateBuffer":  8,
+                                        "s_NgcIsoImportData":  9,
+                                        "s_NgcIsoContainerImportBuffer":  10,
+                                        "s_NgcIsoContainerOpenBuffer":  11,
+                                        "s_NgcIsoExportData":  12,
+                                        "s_NgcIsoCloseBuffer":  13,
+                                        "s_NgcIsoAddProtector":  14,
+                                        "s_NgcIsoRemoveProtector":  15,
+                                        "s_NgcIsoAuthenticateProtector":  16,
+                                        "s_NgcIsoCreateSoftwareKey":  17,
+                                        "s_NgcIsoCreateTpmKey":  18,
+                                        "s_NgcIsoFinalizeTpmKey":  19,
+                                        "s_NgcIsoPregenTpmKey":  20,
+                                        "s_NgcIsoFinalizePregenTpmKey":  21,
+                                        "s_NgcIsoClaimPregenKey":  22,
+                                        "s_NgcIsoSerializePregenKey":  23,
+                                        "s_NgcIsoDeserializePregenKey":  24,
+                                        "s_NgcIsoImportRsaKey":  25,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  26,
+                                        "s_NgcIsoSignHash":  27,
+                                        "s_NgcIsoDecryptData":  28,
+                                        "s_NgcIsoSecretAgreement":  29,
+                                        "s_NgcIsoDeriveKey":  30,
+                                        "s_NgcIsoFreeSecret":  31,
+                                        "s_NgcIsoCreateClaim":  32,
+                                        "s_NgcIsoCreatePassKey":  33,
+                                        "s_NgcIsoPasskeyGetAssertion":  34,
+                                        "s_NgcIsoGetFilteredCredentials":  35,
+                                        "s_TestNgcIsoEncryptData":  36,
+                                        "s_TestNgcIsoDecryptData":  37,
+                                        "s_NgcIsoIsTicketCacheEmpty":  38,
+                                        "s_NgcIsoIsTicketAuthenticated":  39,
+                                        "s_NgcIsoDuplicateTicket":  40,
+                                        "s_NgcIsoReleaseTicket":  41,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  42,
+                                        "s_NgcIsoReleaseAllTickets":  43,
+                                        "s_NgcIsoGetAuthorizationNonce":  44,
+                                        "s_NgcIsoInitializeTpm":  45,
+                                        "s_NgcIsoInitializeTpmCounterStore":  46,
+                                        "s_NgcIsoExportTpmCounterStore":  47,
+                                        "s_NgcIsoSetVelocity":  48,
+                                        "s_NgcIsoTerminate":  49
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.1301"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  7,
+                                        "s_NgcIsoCreateBuffer":  8,
+                                        "s_NgcIsoImportData":  9,
+                                        "s_NgcIsoContainerImportBuffer":  10,
+                                        "s_NgcIsoContainerOpenBuffer":  11,
+                                        "s_NgcIsoExportData":  12,
+                                        "s_NgcIsoCloseBuffer":  13,
+                                        "s_NgcIsoAddProtector":  14,
+                                        "s_NgcIsoRemoveProtector":  15,
+                                        "s_NgcIsoAuthenticateProtector":  16,
+                                        "s_NgcIsoCreateSoftwareKey":  17,
+                                        "s_NgcIsoCreateTpmKey":  18,
+                                        "s_NgcIsoFinalizeTpmKey":  19,
+                                        "s_NgcIsoPregenTpmKey":  20,
+                                        "s_NgcIsoFinalizePregenTpmKey":  21,
+                                        "s_NgcIsoClaimPregenKey":  22,
+                                        "s_NgcIsoSerializePregenKey":  23,
+                                        "s_NgcIsoDeserializePregenKey":  24,
+                                        "s_NgcIsoImportRsaKey":  25,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  26,
+                                        "s_NgcIsoSignHash":  27,
+                                        "s_NgcIsoDecryptData":  28,
+                                        "s_NgcIsoSecretAgreement":  29,
+                                        "s_NgcIsoDeriveKey":  30,
+                                        "s_NgcIsoFreeSecret":  31,
+                                        "s_NgcIsoCreateClaim":  32,
+                                        "s_NgcIsoCreatePassKey":  33,
+                                        "s_NgcIsoPasskeyGetAssertion":  34,
+                                        "s_NgcIsoGetFilteredCredentials":  35,
+                                        "s_NgcIsoCreatePcProtector":  36,
+                                        "s_TestNgcIsoEncryptData":  37,
+                                        "s_TestNgcIsoDecryptData":  38,
+                                        "s_NgcIsoIsTicketCacheEmpty":  39,
+                                        "s_NgcIsoIsTicketAuthenticated":  40,
+                                        "s_NgcIsoDuplicateTicket":  41,
+                                        "s_NgcIsoReleaseTicket":  42,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  43,
+                                        "s_NgcIsoReleaseAllTickets":  44,
+                                        "s_NgcIsoGetAuthorizationNonce":  45,
+                                        "s_NgcIsoInitializeTpm":  46,
+                                        "s_NgcIsoInitializeTpmCounterStore":  47,
+                                        "s_NgcIsoExportTpmCounterStore":  48,
+                                        "s_NgcIsoSetVelocity":  49,
+                                        "s_NgcIsoTestVelocityProxy":  50,
+                                        "s_NgcIsoTerminate":  51
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.1591"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  7,
+                                        "s_NgcIsoCreateBuffer":  8,
+                                        "s_NgcIsoImportData":  9,
+                                        "s_NgcIsoContainerImportBuffer":  10,
+                                        "s_NgcIsoContainerOpenBuffer":  11,
+                                        "s_NgcIsoExportData":  12,
+                                        "s_NgcIsoCloseBuffer":  13,
+                                        "s_NgcIsoAddProtector":  14,
+                                        "s_NgcIsoRemoveProtector":  15,
+                                        "s_NgcIsoAuthenticateProtector":  16,
+                                        "s_NgcIsoCreateSoftwareKey":  17,
+                                        "s_NgcIsoCreateTpmKey":  18,
+                                        "s_NgcIsoFinalizeTpmKey":  19,
+                                        "s_NgcIsoPregenTpmKey":  20,
+                                        "s_NgcIsoFinalizePregenTpmKey":  21,
+                                        "s_NgcIsoClaimPregenKey":  22,
+                                        "s_NgcIsoSerializePregenKey":  23,
+                                        "s_NgcIsoDeserializePregenKey":  24,
+                                        "s_NgcIsoImportRsaKey":  25,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  26,
+                                        "s_NgcIsoSignHash":  27,
+                                        "s_NgcIsoDecryptData":  28,
+                                        "s_NgcIsoSecretAgreement":  29,
+                                        "s_NgcIsoDeriveKey":  30,
+                                        "s_NgcIsoFreeSecret":  31,
+                                        "s_NgcIsoCreateClaim":  32,
+                                        "s_NgcIsoCreatePassKey":  33,
+                                        "s_NgcIsoPasskeyGetAssertion":  34,
+                                        "s_NgcIsoGetFilteredCredentials":  35,
+                                        "s_NgcIsoCreatePcProtector":  36,
+                                        "s_NgcIsoCreateFidoHmacProtector":  37,
+                                        "s_NgcIsoGetPasskey":  38,
+                                        "s_NgcIsoSavePasskey":  39,
+                                        "s_NgcIsoDeletePasskey":  40,
+                                        "s_NgcIsoGetPasskeyIds":  41,
+                                        "s_TestNgcIsoEncryptData":  42,
+                                        "s_TestNgcIsoDecryptData":  43,
+                                        "s_NgcIsoIsTicketCacheEmpty":  44,
+                                        "s_NgcIsoIsTicketAuthenticated":  45,
+                                        "s_NgcIsoDuplicateTicket":  46,
+                                        "s_NgcIsoReleaseTicket":  47,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  48,
+                                        "s_NgcIsoReleaseAllTickets":  49,
+                                        "s_NgcIsoGetAuthorizationNonce":  50,
+                                        "s_NgcIsoInitializeTpm":  51,
+                                        "s_NgcIsoInitializeTpmCounterStore":  52,
+                                        "s_NgcIsoExportTpmCounterStore":  53,
+                                        "s_NgcIsoSetVelocity":  54,
+                                        "s_NgcIsoTestVelocityProxy":  55,
+                                        "s_NgcIsoTerminate":  56
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.1882"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  27,
+                                        "s_NgcIsoGetSessionChallenge":  28,
+                                        "s_NgcIsoSetClientAttestation":  29,
+                                        "s_NgcIsoGetUpdatedKey":  30,
+                                        "s_NgcIsoGetSoftwarePublicKey":  31,
+                                        "s_NgcIsoGetTpmPublicKey":  32,
+                                        "s_NgcIsoGetTpmKspKeyName":  33,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  34,
+                                        "s_NgcIsoGetCacheConfig":  35,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  36,
+                                        "s_NgcIsoSignHash":  37,
+                                        "s_NgcIsoDecryptData":  38,
+                                        "s_NgcIsoSecretAgreement":  39,
+                                        "s_NgcIsoDeriveKey":  40,
+                                        "s_NgcIsoFreeSecret":  41,
+                                        "s_NgcIsoCreateClaim":  42,
+                                        "s_NgcIsoCreatePassKey":  43,
+                                        "s_NgcIsoPasskeyGetAssertion":  44,
+                                        "s_NgcIsoGetFilteredCredentials":  45,
+                                        "s_NgcIsoCreatePcProtector":  46,
+                                        "s_NgcIsoCreateFidoHmacProtector":  47,
+                                        "s_NgcIsoGetPasskey":  48,
+                                        "s_NgcIsoSavePasskey":  49,
+                                        "s_NgcIsoDeletePasskey":  50,
+                                        "s_NgcIsoGetPasskeyIds":  51,
+                                        "s_TestNgcIsoEncryptData":  52,
+                                        "s_TestNgcIsoDecryptData":  53,
+                                        "s_NgcIsoIsTicketCacheEmpty":  54,
+                                        "s_NgcIsoIsTicketAuthenticated":  55,
+                                        "s_NgcIsoDuplicateTicket":  56,
+                                        "s_NgcIsoReleaseTicket":  57,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  58,
+                                        "s_NgcIsoReleaseAllTickets":  59,
+                                        "s_NgcIsoGetAuthorizationNonce":  60,
+                                        "s_NgcIsoInitializeTpm":  61,
+                                        "s_NgcIsoInitializeTpmCounterStore":  62,
+                                        "s_NgcIsoExportTpmCounterStore":  63,
+                                        "s_NgcIsoCreateMonotonicCounter":  64,
+                                        "s_NgcIsoDeleteMonotonicCounter":  65,
+                                        "s_NgcIsoQueryMonotonicCounter":  66,
+                                        "s_NgcIsoIncrementMonotonicCounter":  67,
+                                        "s_NgcIsoSetVelocity":  68,
+                                        "s_NgcIsoTestVelocityProxy":  69,
+                                        "s_NgcIsoTerminate":  70
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.2161"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoCloseKey":  27,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  28,
+                                        "s_NgcIsoGetSessionChallenge":  29,
+                                        "s_NgcIsoSetClientAttestation":  30,
+                                        "s_NgcIsoGetUpdatedKey":  31,
+                                        "s_NgcIsoGetSoftwarePublicKey":  32,
+                                        "s_NgcIsoGetTpmPublicKey":  33,
+                                        "s_NgcIsoGetTpmKspKeyName":  34,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  35,
+                                        "s_NgcIsoGetCacheConfig":  36,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  37,
+                                        "s_NgcIsoSignHash":  38,
+                                        "s_NgcIsoDecryptData":  39,
+                                        "s_NgcIsoSecretAgreement":  40,
+                                        "s_NgcIsoDeriveKey":  41,
+                                        "s_NgcIsoFreeSecret":  42,
+                                        "s_NgcIsoCreateClaim":  43,
+                                        "s_NgcIsoCreatePassKey":  44,
+                                        "s_NgcIsoPasskeyGetAssertion":  45,
+                                        "s_NgcIsoGetFilteredCredentials":  46,
+                                        "s_NgcIsoNewRecoveryBlob":  47,
+                                        "s_NgcIsoAddFidoHmacProtector":  48,
+                                        "s_NgcIsoAddPcProtector":  49,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  50,
+                                        "s_NgcIsoGetPasskey":  51,
+                                        "s_NgcIsoSavePasskey":  52,
+                                        "s_NgcIsoRemovePasskey":  53,
+                                        "s_NgcIsoGetPasskeyIds":  54,
+                                        "s_NgcIsoGetPasskeyList":  55,
+                                        "s_NgcIsoSavePasskeyList":  56,
+                                        "s_TestNgcIsoEncryptData":  57,
+                                        "s_TestNgcIsoDecryptData":  58,
+                                        "s_NgcIsoIsTicketCacheEmpty":  59,
+                                        "s_NgcIsoIsTicketAuthenticated":  60,
+                                        "s_NgcIsoDuplicateTicket":  61,
+                                        "s_NgcIsoReleaseTicket":  62,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  63,
+                                        "s_NgcIsoReleaseAllTickets":  64,
+                                        "s_NgcIsoGetAuthorizationNonce":  65,
+                                        "s_NgcIsoInitializeTpm":  66,
+                                        "s_NgcIsoInitializeTpmCounterStore":  67,
+                                        "s_NgcIsoExportTpmCounterStore":  68,
+                                        "s_NgcIsoCreateMonotonicCounter":  69,
+                                        "s_NgcIsoDeleteMonotonicCounter":  70,
+                                        "s_NgcIsoQueryMonotonicCounter":  71,
+                                        "s_NgcIsoIncrementMonotonicCounter":  72,
+                                        "s_NgcIsoSetVelocity":  73,
+                                        "s_NgcIsoTestVelocityProxy":  74,
+                                        "s_NgcIsoTerminate":  75
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.2454"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoCloseKey":  27,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  28,
+                                        "s_NgcIsoGetSessionChallenge":  29,
+                                        "s_NgcIsoSetClientAttestation":  30,
+                                        "s_NgcIsoGetUpdatedKey":  31,
+                                        "s_NgcIsoGetSoftwarePublicKey":  32,
+                                        "s_NgcIsoGetTpmPublicKey":  33,
+                                        "s_NgcIsoGetTpmKspKeyName":  34,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  35,
+                                        "s_NgcIsoGetCacheConfig":  36,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  37,
+                                        "s_NgcIsoSignHash":  38,
+                                        "s_NgcIsoDecryptData":  39,
+                                        "s_NgcIsoSecretAgreement":  40,
+                                        "s_NgcIsoDeriveKey":  41,
+                                        "s_NgcIsoFreeSecret":  42,
+                                        "s_NgcIsoAuthenticatedReqResp":  43,
+                                        "s_NgcIsoCreateClaim":  44,
+                                        "s_NgcIsoCreatePasskey":  45,
+                                        "s_NgcIsoDeletePasskey":  46,
+                                        "s_NgcIsoPasskeyGetAssertion":  47,
+                                        "s_NgcIsoGetFilteredCredentials":  48,
+                                        "s_NgcIsoNewRecoveryBlob":  49,
+                                        "s_NgcIsoAddFidoHmacProtector":  50,
+                                        "s_NgcIsoAddPcProtector":  51,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  52,
+                                        "s_NgcIsoGetPasskey":  53,
+                                        "s_NgcIsoSavePasskey":  54,
+                                        "s_NgcIsoRemovePasskey":  55,
+                                        "s_NgcIsoGetPasskeyIds":  56,
+                                        "s_NgcIsoGetPasskeyList":  57,
+                                        "s_NgcIsoSavePasskeyList":  58,
+                                        "s_TestNgcIsoEncryptData":  59,
+                                        "s_TestNgcIsoDecryptData":  60,
+                                        "s_NgcIsoIsTicketCacheEmpty":  61,
+                                        "s_NgcIsoIsTicketAuthenticated":  62,
+                                        "s_NgcIsoDuplicateTicket":  63,
+                                        "s_NgcIsoReleaseTicket":  64,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  65,
+                                        "s_NgcIsoReleaseAllTickets":  66,
+                                        "s_NgcIsoGetAuthorizationNonce":  67,
+                                        "s_NgcIsoInitializeTpm":  68,
+                                        "s_NgcIsoInitializeTpmCounterStore":  69,
+                                        "s_NgcIsoExportTpmCounterStore":  70,
+                                        "s_NgcIsoCreateMonotonicCounter":  71,
+                                        "s_NgcIsoDeleteMonotonicCounter":  72,
+                                        "s_NgcIsoQueryMonotonicCounter":  73,
+                                        "s_NgcIsoIncrementMonotonicCounter":  74,
+                                        "s_NgcIsoSetVelocity":  75,
+                                        "s_NgcIsoTestVelocityProxy":  76,
+                                        "s_NgcIsoTerminate":  77
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.3037"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoCloseKey":  27,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  28,
+                                        "s_NgcIsoGetSessionChallenge":  29,
+                                        "s_NgcIsoSetClientAttestation":  30,
+                                        "s_NgcIsoGetUpdatedKey":  31,
+                                        "s_NgcIsoGetSoftwarePublicKey":  32,
+                                        "s_NgcIsoGetTpmPublicKey":  33,
+                                        "s_NgcIsoGetTpmKspKeyName":  34,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  35,
+                                        "s_NgcIsoGetCacheConfig":  36,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  37,
+                                        "s_NgcIsoSignHash":  38,
+                                        "s_NgcIsoDecryptData":  39,
+                                        "s_NgcIsoSecretAgreement":  40,
+                                        "s_NgcIsoDeriveKey":  41,
+                                        "s_NgcIsoFreeSecret":  42,
+                                        "s_NgcIsoAuthenticatedReqResp":  43,
+                                        "s_NgcIsoCreateClaim":  44,
+                                        "s_NgcIsoCreatePasskey":  45,
+                                        "s_NgcIsoDeletePasskey":  46,
+                                        "s_NgcIsoPasskeyGetAssertion":  47,
+                                        "s_NgcIsoGetFilteredCredentials":  48,
+                                        "s_NgcIsoNewRecoveryBlob":  49,
+                                        "s_NgcIsoAddFidoHmacProtector":  50,
+                                        "s_NgcIsoAddPcProtector":  51,
+                                        "s_NgcIsoDeleteProtector":  52,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  53,
+                                        "s_NgcIsoGetPasskey":  54,
+                                        "s_NgcIsoSavePasskey":  55,
+                                        "s_NgcIsoRemovePasskey":  56,
+                                        "s_NgcIsoGetPasskeyIds":  57,
+                                        "s_NgcIsoGetPasskeyList":  58,
+                                        "s_NgcIsoSavePasskeyList":  59,
+                                        "s_TestNgcIsoEncryptData":  60,
+                                        "s_TestNgcIsoDecryptData":  61,
+                                        "s_NgcIsoIsTicketCacheEmpty":  62,
+                                        "s_NgcIsoIsTicketAuthenticated":  63,
+                                        "s_NgcIsoDuplicateTicket":  64,
+                                        "s_NgcIsoReleaseTicket":  65,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  66,
+                                        "s_NgcIsoReleaseAllTickets":  67,
+                                        "s_NgcIsoGetAuthorizationNonce":  68,
+                                        "s_NgcIsoInitializeTpm":  69,
+                                        "s_NgcIsoInitializeTpmCounterStore":  70,
+                                        "s_NgcIsoExportTpmCounterStore":  71,
+                                        "s_NgcIsoCreateMonotonicCounter":  72,
+                                        "s_NgcIsoDeleteMonotonicCounter":  73,
+                                        "s_NgcIsoQueryMonotonicCounter":  74,
+                                        "s_NgcIsoIncrementMonotonicCounter":  75,
+                                        "s_NgcIsoSetVelocity":  76,
+                                        "s_NgcIsoTestVelocityProxy":  77,
+                                        "s_NgcIsoTerminate":  78
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.3323",
+                                      "10.0.26100.3624"
+                                  ],
+                     "Flags":  [
+                                   "TestEncryptOracle",
+                                   "TestDecryptOracle"
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoSignHash":  39,
+                                        "s_NgcIsoDecryptData":  40,
+                                        "s_NgcIsoSecretAgreement":  41,
+                                        "s_NgcIsoDeriveKey":  42,
+                                        "s_NgcIsoFreeSecret":  43,
+                                        "s_NgcIsoAuthenticatedReqResp":  44,
+                                        "s_NgcIsoCreateClaim":  45,
+                                        "s_NgcIsoCreatePasskey":  46,
+                                        "s_NgcIsoDeletePasskey":  47,
+                                        "s_NgcIsoPasskeyGetAssertion":  48,
+                                        "s_NgcIsoGetFilteredCredentials":  49,
+                                        "s_NgcIsoNewRecoveryBlob":  50,
+                                        "s_NgcIsoAddFidoHmacProtector":  51,
+                                        "s_NgcIsoAddPcProtector":  52,
+                                        "s_NgcIsoDeleteProtector":  53,
+                                        "s_NgcIsoCreateScenarioKeys":  54,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  55,
+                                        "s_NgcIsoGetPasskey":  56,
+                                        "s_NgcIsoSavePasskey":  57,
+                                        "s_NgcIsoRemovePasskey":  58,
+                                        "s_NgcIsoGetPasskeyIds":  59,
+                                        "s_NgcIsoGetPasskeyList":  60,
+                                        "s_NgcIsoSavePasskeyList":  61,
+                                        "s_NgcIsoClearPasskeys":  62,
+                                        "s_TestNgcIsoEncryptData":  63,
+                                        "s_TestNgcIsoDecryptData":  64,
+                                        "s_NgcIsoIsTicketCacheEmpty":  65,
+                                        "s_NgcIsoIsTicketAuthenticated":  66,
+                                        "s_NgcIsoDuplicateTicket":  67,
+                                        "s_NgcIsoReleaseTicket":  68,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  69,
+                                        "s_NgcIsoReleaseAllTickets":  70,
+                                        "s_NgcIsoGetAuthorizationNonce":  71,
+                                        "s_NgcIsoInitializeTpm":  72,
+                                        "s_NgcIsoInitializeTpmCounterStore":  73,
+                                        "s_NgcIsoExportTpmCounterStore":  74,
+                                        "s_NgcIsoCreateMonotonicCounter":  75,
+                                        "s_NgcIsoDeleteMonotonicCounter":  76,
+                                        "s_NgcIsoQueryMonotonicCounter":  77,
+                                        "s_NgcIsoIncrementMonotonicCounter":  78,
+                                        "s_NgcIsoSetVelocity":  79,
+                                        "s_NgcIsoTestVelocityProxy":  80,
+                                        "s_NgcIsoTerminate":  81
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.3912",
+                                      "10.0.26100.4202"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoSignHash":  39,
+                                        "s_NgcIsoDecryptData":  40,
+                                        "s_NgcIsoSecretAgreement":  41,
+                                        "s_NgcIsoDeriveKey":  42,
+                                        "s_NgcIsoFreeSecret":  43,
+                                        "s_NgcIsoAuthenticatedReqResp":  44,
+                                        "s_NgcIsoCreateClaim":  45,
+                                        "s_NgcIsoFreeMCloudToken":  46,
+                                        "s_NgcIsoCreatePasskey":  47,
+                                        "s_NgcIsoDeletePasskey":  48,
+                                        "s_NgcIsoPasskeyGetAssertion":  49,
+                                        "s_NgcIsoGetFilteredCredentials":  50,
+                                        "s_NgcIsoNewRecoveryBlob":  51,
+                                        "s_NgcIsoAddFidoHmacProtector":  52,
+                                        "s_NgcIsoAddPcProtector":  53,
+                                        "s_NgcIsoGetPcProtectorNonce":  54,
+                                        "s_NgcIsoFreeMCloudToken#55":  55,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  56,
+                                        "s_NgcIsoDeleteProtector":  57,
+                                        "s_NgcIsoRotateAuthorizationKeys":  58,
+                                        "s_NgcIsoCreateScenarioKeys":  59,
+                                        "s_NgcIsoRotateScenarioKeys":  60,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  61,
+                                        "s_NgcIsoGetPasskey":  62,
+                                        "s_NgcIsoSavePasskey":  63,
+                                        "s_NgcIsoRemovePasskey":  64,
+                                        "s_NgcIsoGetPasskeyIds":  65,
+                                        "s_NgcIsoClearPasskeys":  66,
+                                        "s_NgcIsoIsTicketCacheEmpty":  67,
+                                        "s_NgcIsoIsTicketAuthenticated":  68,
+                                        "s_NgcIsoDuplicateTicket":  69,
+                                        "s_NgcIsoReleaseTicket":  70,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  71,
+                                        "s_NgcIsoReleaseAllTickets":  72,
+                                        "s_NgcIsoGetAuthorizationNonce":  73,
+                                        "s_NgcIsoInitializeTpm":  74,
+                                        "s_NgcIsoInitializeTpmCounterStore":  75,
+                                        "s_NgcIsoExportTpmCounterStore":  76,
+                                        "s_NgcIsoCreateMonotonicCounter":  77,
+                                        "s_NgcIsoDeleteMonotonicCounter":  78,
+                                        "s_NgcIsoQueryMonotonicCounter":  79,
+                                        "s_NgcIsoIncrementMonotonicCounter":  80,
+                                        "s_NgcIsoSetVelocity":  81,
+                                        "s_NgcIsoTestVelocityProxy":  82,
+                                        "s_NgcIsoTerminate":  83
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.4484"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoSignHash":  39,
+                                        "s_NgcIsoDecryptData":  40,
+                                        "s_NgcIsoSecretAgreement":  41,
+                                        "s_NgcIsoDeriveKey":  42,
+                                        "s_NgcIsoFreeSecret":  43,
+                                        "s_NgcIsoAuthenticatedReqResp":  44,
+                                        "s_NgcIsoCreateClaim":  45,
+                                        "s_NgcIsoFreeMCloudToken":  46,
+                                        "s_NgcIsoCreatePasskey":  47,
+                                        "s_NgcIsoDeletePasskey":  48,
+                                        "s_NgcIsoPasskeyGetAssertion":  49,
+                                        "s_NgcIsoGetFilteredCredentials":  50,
+                                        "s_NgcIsoNewRecoveryBlob":  51,
+                                        "s_NgcIsoAddFidoHmacProtector":  52,
+                                        "s_NgcIsoAddPcProtector":  53,
+                                        "s_NgcIsoGetPcProtectorNonce":  54,
+                                        "s_NgcIsoFreeMCloudToken#55":  55,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  56,
+                                        "s_NgcIsoDeleteProtector":  57,
+                                        "s_NgcIsoRotateAuthorizationKeys":  58,
+                                        "s_NgcIsoCreateScenarioKeys":  59,
+                                        "s_NgcIsoRotateScenarioKeys":  60,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  61,
+                                        "s_NgcIsoGetPasskey":  62,
+                                        "s_NgcIsoSavePasskey":  63,
+                                        "s_NgcIsoRemovePasskey":  64,
+                                        "s_NgcIsoGetAllPasskeyIds":  65,
+                                        "s_NgcIsoGetUpdatedPasskeyIds":  66,
+                                        "s_NgcIsoClearPasskeys":  67,
+                                        "s_NgcIsoCommitInternalChanges":  68,
+                                        "s_NgcIsoIsTicketCacheEmpty":  69,
+                                        "s_NgcIsoIsTicketAuthenticated":  70,
+                                        "s_NgcIsoDuplicateTicket":  71,
+                                        "s_NgcIsoReleaseTicket":  72,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  73,
+                                        "s_NgcIsoReleaseAllTickets":  74,
+                                        "s_NgcIsoGetAuthorizationNonce":  75,
+                                        "s_NgcIsoInitializeTpm":  76,
+                                        "s_NgcIsoInitializeTpmCounterStore":  77,
+                                        "s_NgcIsoExportTpmCounterStore":  78,
+                                        "s_NgcIsoCreateMonotonicCounter":  79,
+                                        "s_NgcIsoDeleteMonotonicCounter":  80,
+                                        "s_NgcIsoQueryMonotonicCounter":  81,
+                                        "s_NgcIsoIncrementMonotonicCounter":  82,
+                                        "s_NgcIsoSetVelocity":  83,
+                                        "s_NgcIsoTestVelocityProxy":  84,
+                                        "s_NgcIsoTerminate":  85
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.4768",
+                                      "10.0.26100.4946"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoSignHash":  39,
+                                        "s_NgcIsoDecryptData":  40,
+                                        "s_NgcIsoSecretAgreement":  41,
+                                        "s_NgcIsoDeriveKey":  42,
+                                        "s_NgcIsoFreeSecret":  43,
+                                        "s_NgcIsoAuthenticatedReqResp":  44,
+                                        "s_NgcIsoCreateClaim":  45,
+                                        "s_NgcIsoFreeMCloudToken":  46,
+                                        "s_NgcIsoCreatePasskey":  47,
+                                        "s_NgcIsoDeletePasskey":  48,
+                                        "s_NgcIsoPasskeyGetAssertion":  49,
+                                        "s_NgcIsoGetFilteredCredentials":  50,
+                                        "s_NgcIsoNewRecoveryBlob":  51,
+                                        "s_NgcIsoAddFidoHmacProtector":  52,
+                                        "s_NgcIsoAddPcProtector":  53,
+                                        "s_NgcIsoGetPcProtectorNonce":  54,
+                                        "s_NgcIsoFreePcProtectorNonceSession":  55,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  56,
+                                        "s_NgcIsoDeleteProtector":  57,
+                                        "s_NgcIsoRotateAuthorizationKeys":  58,
+                                        "s_NgcIsoCreateScenarioKeys":  59,
+                                        "s_NgcIsoRotateScenarioKeys":  60,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  61,
+                                        "s_NgcIsoLockboxProtect":  62,
+                                        "s_NgcIsoLockboxUnprotect":  63,
+                                        "s_NgcIsoGetPasskey":  64,
+                                        "s_NgcIsoSavePasskey":  65,
+                                        "s_NgcIsoRemovePasskey":  66,
+                                        "s_NgcIsoGetAllPasskeyIds":  67,
+                                        "s_NgcIsoGetUpdatedPasskeyIds":  68,
+                                        "s_NgcIsoClearPasskeys":  69,
+                                        "s_NgcIsoCommitInternalChanges":  70,
+                                        "s_NgcIsoIsTicketCacheEmpty":  71,
+                                        "s_NgcIsoIsTicketAuthenticated":  72,
+                                        "s_NgcIsoDuplicateTicket":  73,
+                                        "s_NgcIsoReleaseTicket":  74,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  75,
+                                        "s_NgcIsoReleaseAllTickets":  76,
+                                        "s_NgcIsoGetAuthorizationNonce":  77,
+                                        "s_NgcIsoInitializeTpm":  78,
+                                        "s_NgcIsoInitializeTpmCounterStore":  79,
+                                        "s_NgcIsoExportTpmCounterStore":  80,
+                                        "s_NgcIsoCreateMonotonicCounter":  81,
+                                        "s_NgcIsoDeleteMonotonicCounter":  82,
+                                        "s_NgcIsoQueryMonotonicCounter":  83,
+                                        "s_NgcIsoIncrementMonotonicCounter":  84,
+                                        "s_NgcIsoTerminate":  85
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.5074"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoGetAuthorizationContext":  39,
+                                        "s_NgcIsoSignHash":  40,
+                                        "s_NgcIsoDecryptData":  41,
+                                        "s_NgcIsoSecretAgreement":  42,
+                                        "s_NgcIsoDeriveKey":  43,
+                                        "s_NgcIsoFreeSecret":  44,
+                                        "s_NgcIsoAuthenticatedReqResp":  45,
+                                        "s_NgcIsoCreateClaim":  46,
+                                        "s_NgcIsoFreeMCloudToken":  47,
+                                        "s_NgcIsoCreatePasskey":  48,
+                                        "s_NgcIsoDeletePasskey":  49,
+                                        "s_NgcIsoPasskeyGetAssertion":  50,
+                                        "s_NgcIsoGetFilteredCredentials":  51,
+                                        "s_NgcIsoNewRecoveryBlob":  52,
+                                        "s_NgcIsoAddFidoHmacProtector":  53,
+                                        "s_NgcIsoAddPcProtector":  54,
+                                        "s_NgcIsoGetPcProtectorNonce":  55,
+                                        "s_NgcIsoFreePcProtectorNonceSession":  56,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  57,
+                                        "s_NgcIsoDeleteProtector":  58,
+                                        "s_NgcIsoRotateAuthorizationKeys":  59,
+                                        "s_NgcIsoCreateScenarioKeys":  60,
+                                        "s_NgcIsoRotateScenarioKeys":  61,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  62,
+                                        "s_NgcIsoLockboxProtect":  63,
+                                        "s_NgcIsoLockboxUnprotect":  64,
+                                        "s_NgcIsoGetPasskey":  65,
+                                        "s_NgcIsoSavePasskey":  66,
+                                        "s_NgcIsoRemovePasskey":  67,
+                                        "s_NgcIsoGetAllPasskeyIds":  68,
+                                        "s_NgcIsoGetUpdatedPasskeyIds":  69,
+                                        "s_NgcIsoClearPasskeys":  70,
+                                        "s_NgcIsoCommitInternalChanges":  71,
+                                        "s_NgcIsoIsTicketCacheEmpty":  72,
+                                        "s_NgcIsoIsTicketAuthenticated":  73,
+                                        "s_NgcIsoDuplicateTicket":  74,
+                                        "s_NgcIsoReleaseTicket":  75,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  76,
+                                        "s_NgcIsoReleaseAllTickets":  77,
+                                        "s_NgcIsoGetAuthorizationNonce":  78,
+                                        "s_NgcIsoInitializeTpm":  79,
+                                        "s_NgcIsoInitializeTpmCounterStore":  80,
+                                        "s_NgcIsoExportTpmCounterStore":  81,
+                                        "s_NgcIsoCreateMonotonicCounter":  82,
+                                        "s_NgcIsoDeleteMonotonicCounter":  83,
+                                        "s_NgcIsoQueryMonotonicCounter":  84,
+                                        "s_NgcIsoIncrementMonotonicCounter":  85,
+                                        "s_NgcIsoTerminate":  86
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.6725",
+                                      "10.0.26100.6899"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoGetAuthorizationContext":  39,
+                                        "s_NgcIsoSignHash":  40,
+                                        "s_NgcIsoDecryptData":  41,
+                                        "s_NgcIsoSecretAgreement":  42,
+                                        "s_NgcIsoDeriveKey":  43,
+                                        "s_NgcIsoFreeSecret":  44,
+                                        "s_NgcIsoAuthenticatedReqResp":  45,
+                                        "s_NgcIsoCreateClaim":  46,
+                                        "s_NgcIsoFreeMCloudToken":  47,
+                                        "s_NgcIsoCreatePasskey":  48,
+                                        "s_NgcIsoDeletePasskey":  49,
+                                        "s_NgcIsoPasskeyGetAssertion":  50,
+                                        "s_NgcIsoGetFilteredCredentials":  51,
+                                        "s_NgcIsoNewRecoveryBlob":  52,
+                                        "s_NgcIsoAddFidoHmacProtector":  53,
+                                        "s_NgcIsoAddPcProtector":  54,
+                                        "s_NgcIsoGetPcProtectorNonce":  55,
+                                        "s_NgcIsoFreePcProtectorNonceSession":  56,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  57,
+                                        "s_NgcIsoDeleteProtector":  58,
+                                        "s_NgcIsoRotateAuthorizationKeys":  59,
+                                        "s_NgcIsoCreateScenarioKeys":  60,
+                                        "s_NgcIsoRotateScenarioKeys":  61,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  62,
+                                        "s_NgcIsoLockboxProtect":  63,
+                                        "s_NgcIsoLockboxUnprotect":  64,
+                                        "s_NgcIsoGetPasskey":  65,
+                                        "s_NgcIsoSavePasskey":  66,
+                                        "s_NgcIsoRemovePasskey":  67,
+                                        "s_NgcIsoGetAllPasskeyIds":  68,
+                                        "s_NgcIsoGetUpdatedPasskeyIds":  69,
+                                        "s_NgcIsoClearPasskeys":  70,
+                                        "s_NgcIsoCommitInternalChanges":  71,
+                                        "s_NgcIsoIsTicketCacheEmpty":  72,
+                                        "s_NgcIsoIsTicketAuthenticated":  73,
+                                        "s_NgcIsoDuplicateTicket":  74,
+                                        "s_NgcIsoReleaseTicket":  75,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  76,
+                                        "s_NgcIsoReleaseAllTickets":  77,
+                                        "s_NgcIsoGetAuthorizationNonce":  78,
+                                        "s_NgcIsoInitializeTpm":  79,
+                                        "s_NgcIsoInitializeTpmCounterStore":  80,
+                                        "s_NgcIsoExportTpmCounterStore":  81,
+                                        "s_NgcIsoCreateMonotonicCounter":  82,
+                                        "s_NgcIsoDeleteMonotonicCounter":  83,
+                                        "s_NgcIsoQueryMonotonicCounter":  84,
+                                        "s_NgcIsoIncrementMonotonicCounter":  85,
+                                        "s_NgcIsoTerminate":  86,
+                                        "s_NgcIsoPing":  87
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.7019",
+                                      "10.0.26100.7309",
+                                      "10.0.26100.7623",
+                                      "10.0.26100.7705",
+                                      "10.0.26100.7824",
+                                      "10.0.26100.7920",
+                                      "10.0.26100.8115",
+                                      "10.0.26100.8246",
+                                      "10.0.26100.8457",
+                                      "10.0.26100.8521",
+                                      "10.0.26100.8737",
+                                      "10.0.26100.8875",
+                                      "10.0.26100.8972",
+                                      "10.0.26100.9278",
+                                      "10.0.26100.9444",
+                                      "10.0.26100.9549",
+                                      "10.0.26100.9711"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoSignHash":  39,
+                                        "s_NgcIsoDecryptData":  40,
+                                        "s_NgcIsoSecretAgreement":  41,
+                                        "s_NgcIsoDeriveKey":  42,
+                                        "s_NgcIsoFreeSecret":  43,
+                                        "s_NgcIsoAuthenticatedReqResp":  44,
+                                        "s_NgcIsoCreateClaim":  45,
+                                        "s_NgcIsoFreeMCloudToken":  46,
+                                        "s_NgcIsoCreatePasskey":  47,
+                                        "s_NgcIsoDeletePasskey":  48,
+                                        "s_NgcIsoPasskeyGetAssertion":  49,
+                                        "s_NgcIsoGetFilteredCredentials":  50,
+                                        "s_NgcIsoNewRecoveryBlob":  51,
+                                        "s_NgcIsoAddFidoHmacProtector":  52,
+                                        "s_NgcIsoAddPcProtector":  53,
+                                        "s_NgcIsoGetPcProtectorNonce":  54,
+                                        "s_NgcIsoFreePcProtectorNonceSession":  55,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  56,
+                                        "s_NgcIsoDeleteProtector":  57,
+                                        "s_NgcIsoRotateAuthorizationKeys":  58,
+                                        "s_NgcIsoCreateScenarioKeys":  59,
+                                        "s_NgcIsoRotateScenarioKeys":  60,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  61,
+                                        "s_NgcIsoLockboxProtect":  62,
+                                        "s_NgcIsoLockboxUnprotect":  63,
+                                        "s_NgcIsoGetPasskey":  64,
+                                        "s_NgcIsoSavePasskey":  65,
+                                        "s_NgcIsoRemovePasskey":  66,
+                                        "s_NgcIsoGetAllPasskeyIds":  67,
+                                        "s_NgcIsoGetUpdatedPasskeyIds":  68,
+                                        "s_NgcIsoClearPasskeys":  69,
+                                        "s_NgcIsoCommitInternalChanges":  70,
+                                        "s_NgcIsoIsTicketCacheEmpty":  71,
+                                        "s_NgcIsoIsTicketAuthenticated":  72,
+                                        "s_NgcIsoDuplicateTicket":  73,
+                                        "s_NgcIsoReleaseTicket":  74,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  75,
+                                        "s_NgcIsoReleaseAllTickets":  76,
+                                        "s_NgcIsoGetAuthorizationNonce":  77,
+                                        "s_NgcIsoInitializeTpm":  78,
+                                        "s_NgcIsoInitializeTpmCounterStore":  79,
+                                        "s_NgcIsoExportTpmCounterStore":  80,
+                                        "s_NgcIsoCreateMonotonicCounter":  81,
+                                        "s_NgcIsoDeleteMonotonicCounter":  82,
+                                        "s_NgcIsoQueryMonotonicCounter":  83,
+                                        "s_NgcIsoIncrementMonotonicCounter":  84,
+                                        "s_NgcIsoTerminate":  85,
+                                        "s_NgcIsoPing":  86
+                                    }
+                 },
+                 {
+                     "Versions":  [
+                                      "10.0.26100.9818",
+                                      "10.0.26100.10068",
+                                      "10.0.28000.1575",
+                                      "10.0.28000.1643",
+                                      "10.0.28000.1761",
+                                      "10.0.28000.1830",
+                                      "10.0.28000.1896",
+                                      "10.0.28000.2179",
+                                      "10.0.28000.2336",
+                                      "10.0.28000.2525",
+                                      "10.0.28000.2605",
+                                      "10.0.28000.2804",
+                                      "10.0.28000.2952",
+                                      "10.0.28000.3086",
+                                      "10.0.28000.3231",
+                                      "10.0.28000.3365",
+                                      "10.0.28000.3614"
+                                  ],
+                     "Flags":  [
+
+                               ],
+                     "Operations":  {
+                                        "s_NgcIsoOpenContainer":  0,
+                                        "s_NgcIsoAddNewContainer":  1,
+                                        "s_NgcIsoAddExistingContainer":  2,
+                                        "s_NgcIsoFinalizeContainer":  3,
+                                        "s_NgcIsoRemoveContainer":  4,
+                                        "s_NgcIsoCloseContainer":  5,
+                                        "s_NgcIsoGetContainerTrustLevel":  6,
+                                        "s_NgcIsoGetContainerSecureId":  7,
+                                        "s_NgcIsoSetContainerPostLogonCachingPolicy":  8,
+                                        "s_NgcIsoCreateBuffer":  9,
+                                        "s_NgcIsoImportData":  10,
+                                        "s_NgcIsoContainerImportBuffer":  11,
+                                        "s_NgcIsoContainerOpenBuffer":  12,
+                                        "s_NgcIsoExportData":  13,
+                                        "s_NgcIsoCloseBuffer":  14,
+                                        "s_NgcIsoAddProtector":  15,
+                                        "s_NgcIsoRemoveProtector":  16,
+                                        "s_NgcIsoAuthenticateProtector":  17,
+                                        "s_NgcIsoCreateSoftwareKey":  18,
+                                        "s_NgcIsoCreateTpmKey":  19,
+                                        "s_NgcIsoFinalizeTpmKey":  20,
+                                        "s_NgcIsoPregenTpmKey":  21,
+                                        "s_NgcIsoFinalizePregenTpmKey":  22,
+                                        "s_NgcIsoClaimPregenKey":  23,
+                                        "s_NgcIsoSerializePregenKey":  24,
+                                        "s_NgcIsoDeserializePregenKey":  25,
+                                        "s_NgcIsoImportRsaKey":  26,
+                                        "s_NgcIsoOpenKey":  27,
+                                        "s_NgcIsoCloseKey":  28,
+                                        "s_NgcIsoGetTrustletSignedPublicKey":  29,
+                                        "s_NgcIsoGetSessionChallenge":  30,
+                                        "s_NgcIsoSetClientAttestation":  31,
+                                        "s_NgcIsoGetUpdatedKey":  32,
+                                        "s_NgcIsoGetSoftwarePublicKey":  33,
+                                        "s_NgcIsoGetTpmPublicKey":  34,
+                                        "s_NgcIsoGetTpmKspKeyName":  35,
+                                        "s_NgcIsoGetIncrementedEphemeralCounter":  36,
+                                        "s_NgcIsoGetCacheConfig":  37,
+                                        "s_NgcIsoGetIsSecureIdOwnerId":  38,
+                                        "s_NgcIsoSignHash":  39,
+                                        "s_NgcIsoDecryptData":  40,
+                                        "s_NgcIsoSecretAgreement":  41,
+                                        "s_NgcIsoDeriveKey":  42,
+                                        "s_NgcIsoFreeSecret":  43,
+                                        "s_NgcIsoAuthenticatedReqResp":  44,
+                                        "s_NgcIsoCreateClaim":  45,
+                                        "s_NgcIsoFreeMCloudToken":  46,
+                                        "s_NgcIsoCreatePasskey":  47,
+                                        "s_NgcIsoDeletePasskey":  48,
+                                        "s_NgcIsoPasskeyGetAssertion":  49,
+                                        "s_NgcIsoGetFilteredCredentials":  50,
+                                        "s_NgcIsoNewRecoveryBlob":  51,
+                                        "s_NgcIsoAddFidoHmacProtector":  52,
+                                        "s_NgcIsoAddPcProtector":  53,
+                                        "s_NgcIsoGetPcProtectorNonce":  54,
+                                        "s_NgcIsoFreePcProtectorNonceSession":  55,
+                                        "s_NgcIsoAuthorizeFromPcProtector":  56,
+                                        "s_NgcIsoDeleteProtector":  57,
+                                        "s_NgcIsoRotateAuthorizationKeys":  58,
+                                        "s_NgcIsoCreateScenarioKeys":  59,
+                                        "s_NgcIsoRotateScenarioKeys":  60,
+                                        "s_NgcIsoAuthorizeFromFidoHmacProtector":  61,
+                                        "s_NgcIsoLockboxProtect":  62,
+                                        "s_NgcIsoLockboxUnprotect":  63,
+                                        "s_NgcIsoGetPasskey":  64,
+                                        "s_NgcIsoSavePasskey":  65,
+                                        "s_NgcIsoRemovePasskey":  66,
+                                        "s_NgcIsoGetAllPasskeyIds":  67,
+                                        "s_NgcIsoGetUpdatedPasskeyIds":  68,
+                                        "s_NgcIsoClearPasskeys":  69,
+                                        "s_NgcIsoCommitInternalChanges":  70,
+                                        "s_NgcIsoIsTicketCacheEmpty":  71,
+                                        "s_NgcIsoIsTicketAuthenticated":  72,
+                                        "s_NgcIsoDuplicateTicket":  73,
+                                        "s_NgcIsoReleaseTicket":  74,
+                                        "s_NgcIsoReleaseAllCacheWhileUnlockedTickets":  75,
+                                        "s_NgcIsoReleaseAllTickets":  76,
+                                        "s_NgcIsoGetAuthorizationNonce":  77,
+                                        "s_NgcIsoInitializeTpm":  78,
+                                        "s_NgcIsoInitializeTpmCounterStore":  79,
+                                        "s_NgcIsoExportTpmCounterStore":  80,
+                                        "s_NgcIsoCreateMonotonicCounter":  81,
+                                        "s_NgcIsoDeleteMonotonicCounter":  82,
+                                        "s_NgcIsoQueryMonotonicCounter":  83,
+                                        "s_NgcIsoIncrementMonotonicCounter":  84,
+                                        "s_NgcIsoClearTieredModalityAfuState":  85,
+                                        "s_NgcIsoClearTieredModalityAfuState#86":  86,
+                                        "s_NgcIsoTerminate":  87,
+                                        "s_NgcIsoPing":  88
+                                    }
+                 }
+             ],
+    "NgcSvcCacheTables":  [
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.1"
+                                               ],
+                                  "PinCacheManagerRva":  1094480
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.712",
+                                                   "10.0.26100.1150"
+                                               ],
+                                  "PinCacheManagerRva":  1102672
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.1301"
+                                               ],
+                                  "PinCacheManagerRva":  1135760
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.1591"
+                                               ],
+                                  "PinCacheManagerRva":  1144016
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.1882",
+                                                   "10.0.26100.2161"
+                                               ],
+                                  "PinCacheManagerRva":  1164496
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.2454"
+                                               ],
+                                  "PinCacheManagerRva":  1160400
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.3037",
+                                                   "10.0.26100.3323",
+                                                   "10.0.26100.3624",
+                                                   "10.0.26100.9949"
+                                               ],
+                                  "PinCacheManagerRva":  1168592
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.3912",
+                                                   "10.0.26100.4061"
+                                               ],
+                                  "PinCacheManagerRva":  1205472
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.4202",
+                                                   "10.0.26100.4484"
+                                               ],
+                                  "PinCacheManagerRva":  1209568
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.4768"
+                                               ],
+                                  "PinCacheManagerRva":  1213712
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.5074"
+                                               ],
+                                  "PinCacheManagerRva":  1189376
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.6725",
+                                                   "10.0.26100.6899"
+                                               ],
+                                  "PinCacheManagerRva":  1185248
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.7019"
+                                               ],
+                                  "PinCacheManagerRva":  1193392
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.7309"
+                                               ],
+                                  "PinCacheManagerRva":  1193440
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.7705"
+                                               ],
+                                  "PinCacheManagerRva":  1181104
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.7920"
+                                               ],
+                                  "PinCacheManagerRva":  1217920
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.8115",
+                                                   "10.0.26100.8246"
+                                               ],
+                                  "PinCacheManagerRva":  1213680
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.8328",
+                                                   "10.0.26100.8457"
+                                               ],
+                                  "PinCacheManagerRva":  1213760
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.8521"
+                                               ],
+                                  "PinCacheManagerRva":  1221984
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.8737",
+                                                   "10.0.26100.8875"
+                                               ],
+                                  "PinCacheManagerRva":  1222064
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.8973",
+                                                   "10.0.26100.9168"
+                                               ],
+                                  "PinCacheManagerRva":  1222032
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.9278",
+                                                   "10.0.28000.3086"
+                                               ],
+                                  "PinCacheManagerRva":  1222048
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.9549"
+                                               ],
+                                  "PinCacheManagerRva":  1217904
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.9711"
+                                               ],
+                                  "PinCacheManagerRva":  1222016
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.9818"
+                                               ],
+                                  "PinCacheManagerRva":  1230512
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.26100.10068"
+                                               ],
+                                  "PinCacheManagerRva":  1226352
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.1516"
+                                               ],
+                                  "PinCacheManagerRva":  1176928
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.1643"
+                                               ],
+                                  "PinCacheManagerRva":  1209712
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.1761",
+                                                   "10.0.28000.1830"
+                                               ],
+                                  "PinCacheManagerRva":  1205600
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.2179"
+                                               ],
+                                  "PinCacheManagerRva":  1221968
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.2336",
+                                                   "10.0.28000.2525"
+                                               ],
+                                  "PinCacheManagerRva":  1226096
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.2608",
+                                                   "10.0.28000.2704",
+                                                   "10.0.28000.3231"
+                                               ],
+                                  "PinCacheManagerRva":  1226160
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.2804"
+                                               ],
+                                  "PinCacheManagerRva":  1226144
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.3365"
+                                               ],
+                                  "PinCacheManagerRva":  1216848
+                              },
+                              {
+                                  "Architecture":  "Amd64",
+                                  "Versions":  [
+                                                   "10.0.28000.3614"
+                                               ],
+                                  "PinCacheManagerRva":  1212528
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.712",
+                                                   "10.0.26100.1150"
+                                               ],
+                                  "PinCacheManagerRva":  1163712
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.1301"
+                                               ],
+                                  "PinCacheManagerRva":  1209152
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.1591"
+                                               ],
+                                  "PinCacheManagerRva":  1213248
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.1882",
+                                                   "10.0.26100.2454"
+                                               ],
+                                  "PinCacheManagerRva":  1225536
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.2161"
+                                               ],
+                                  "PinCacheManagerRva":  1221440
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.3037"
+                                               ],
+                                  "PinCacheManagerRva":  1233728
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.3323",
+                                                   "10.0.26100.3624"
+                                               ],
+                                  "PinCacheManagerRva":  1237824
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.3912",
+                                                   "10.0.26100.4061"
+                                               ],
+                                  "PinCacheManagerRva":  1270608
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.4202",
+                                                   "10.0.26100.4484"
+                                               ],
+                                  "PinCacheManagerRva":  1274704
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.4768"
+                                               ],
+                                  "PinCacheManagerRva":  1274752
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.5074"
+                                               ],
+                                  "PinCacheManagerRva":  1254512
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.6725",
+                                                   "10.0.26100.6899"
+                                               ],
+                                  "PinCacheManagerRva":  1254480
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.7019"
+                                               ],
+                                  "PinCacheManagerRva":  1262624
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.7309",
+                                                   "10.0.26100.7623"
+                                               ],
+                                  "PinCacheManagerRva":  1254416
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.7705",
+                                                   "10.0.26100.7824"
+                                               ],
+                                  "PinCacheManagerRva":  1250272
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.7920"
+                                               ],
+                                  "PinCacheManagerRva":  1295280
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.8115",
+                                                   "10.0.26100.8246"
+                                               ],
+                                  "PinCacheManagerRva":  1295136
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.8117",
+                                                   "10.0.26100.8521"
+                                               ],
+                                  "PinCacheManagerRva":  1303440
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.8457"
+                                               ],
+                                  "PinCacheManagerRva":  1299312
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.8737",
+                                                   "10.0.26100.8875"
+                                               ],
+                                  "PinCacheManagerRva":  1303520
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.8973"
+                                               ],
+                                  "PinCacheManagerRva":  1299392
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.9168"
+                                               ],
+                                  "PinCacheManagerRva":  1303488
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.9278"
+                                               ],
+                                  "PinCacheManagerRva":  1307600
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.9549"
+                                               ],
+                                  "PinCacheManagerRva":  1299360
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.9711"
+                                               ],
+                                  "PinCacheManagerRva":  1307568
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.9818"
+                                               ],
+                                  "PinCacheManagerRva":  1316064
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.26100.10068"
+                                               ],
+                                  "PinCacheManagerRva":  1307808
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.1575"
+                                               ],
+                                  "PinCacheManagerRva":  1295248
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.1643"
+                                               ],
+                                  "PinCacheManagerRva":  1336224
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.1761",
+                                                   "10.0.28000.1830"
+                                               ],
+                                  "PinCacheManagerRva":  1336208
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.1896"
+                                               ],
+                                  "PinCacheManagerRva":  1344352
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.2179"
+                                               ],
+                                  "PinCacheManagerRva":  1348480
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.2336",
+                                                   "10.0.28000.2525"
+                                               ],
+                                  "PinCacheManagerRva":  1360800
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.2608",
+                                                   "10.0.28000.2704"
+                                               ],
+                                  "PinCacheManagerRva":  1360864
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.2804",
+                                                   "10.0.28000.3231"
+                                               ],
+                                  "PinCacheManagerRva":  1360848
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.3086"
+                                               ],
+                                  "PinCacheManagerRva":  1356736
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.3365"
+                                               ],
+                                  "PinCacheManagerRva":  1376480
+                              },
+                              {
+                                  "Architecture":  "Arm64",
+                                  "Versions":  [
+                                                   "10.0.28000.3614"
+                                               ],
+                                  "PinCacheManagerRva":  1372368
+                              }
+                          ]
+}

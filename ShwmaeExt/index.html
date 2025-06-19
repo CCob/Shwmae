@@ -1,37 +1,68 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name = "viewport" content = "width=device-width, initial-scale = 1.0">
-    <meta http-equiv = "X-UA-Compatible" content = "ie=edge">
-    <title>Shwmae Chrome Extension</title>
-    <link href = "style.css" rel = "stylesheet" type = "text/css"> 
-    <link href = "css/bootstrap.min.css" rel = "stylesheet" type = "text/css">   
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shwmae</title>
+    <link href="style.css" rel="stylesheet">
   </head>
   <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div class="brand-mark crossed-fingerprint" aria-hidden="true">
+          <span class="fingerprint-glyph">&#xE928;</span>
+        </div>
+        <div>
+          <div class="eyebrow">WebAuthn relay</div>
+          <h1>Shwmae</h1>
+          <p>Passkeys, without the finger-wagging.</p>
+        </div>
+      </header>
 
-    <nav class="navbar navbar-light bg-primary">
-      <span class="navbar-brand mb-0 h1">Shwmae WebAuthn Proxy</span>
-    </nav>
-
-    <div id="cred-holder"></div>
-
-    <hr/>
-
-    <form id="options" class="p-2">
-        <div class="form-group row">
-          <label id="serverHelp" for="server" class="col-sm-3 col-form-label">Listener address</label>
-          <div class="col-sm-9">
-            <input type="text" class="form-control input-sm" id="server" placeholder="http://1.2.3.5:8000">
+      <section class="connection-panel" aria-labelledby="connection-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Relay</span>
+            <h2 id="connection-title">Listener connection</h2>
           </div>
-        </div>        
-        <button type="submit" class="btn btn-primary">Save</button>
-    </form>
+          <div id="connection-state" class="status-pill status-offline">
+            <span class="status-dot"></span>
+            <span id="connection-label">Not connected</span>
+          </div>
+        </div>
+        <form id="options">
+          <label for="server">Listener URL</label>
+          <div class="input-row">
+            <input type="url" id="server" spellcheck="false" autocomplete="off" placeholder="http://192.0.2.10:8000" required>
+            <button type="submit" id="save-button">Connect</button>
+          </div>
+          <p id="listener-message" class="field-help">The extension talks directly to this Shwmae listener.</p>
+        </form>
+      </section>
 
-    <hr/>
+      <section class="credentials-panel" aria-labelledby="rps-title">
+        <div class="section-heading credentials-heading">
+          <div>
+            <span class="section-kicker">Enrolled sites</span>
+            <h2 id="rps-title">Relying parties</h2>
+          </div>
+          <div class="heading-actions">
+            <span id="rp-count" class="count-badge">0</span>
+            <button id="refresh-button" class="icon-button" type="button" title="Refresh relying parties" aria-label="Refresh relying parties">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div id="rp-status" class="empty-state">
+          <div class="empty-icon" aria-hidden="true">&#xE928;</div>
+          <strong>No listener connected</strong>
+          <span>Connect to discover enrolled relying parties.</span>
+        </div>
+        <div id="rp-holder" class="rp-list" aria-live="polite"></div>
+      </section>
 
-    <script src="js/jquery.min.js"></script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="scripts.js"></script>    
+      <footer><span class="footer-dot"></span>Account selection appears only when a site requests a passkey.</footer>
+    </main>
+    <script src="scripts.js"></script>
   </body>
 </html>

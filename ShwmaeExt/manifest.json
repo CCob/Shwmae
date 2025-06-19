@@ -7,6 +7,10 @@
   "permissions": [
     "storage"
   ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
   "content_scripts": [
     {
       "matches": [
@@ -19,7 +23,7 @@
     }
   ],
   "web_accessible_resources": [{
-      "resources" : ["webauthn-inject.js"],
+      "resources" : ["webauthn-inject.js", "dialog.css"],
       "matches": ["<all_urls>"]
     }
   ],
@@ -30,10 +34,7 @@
   "action": {
     "default_icon": {"32": "logo.png"},
     "default_popup": "index.html",
-    "default_title": "A tooltip popup description when you hover over the Chrome Extension icon."
-  },
-  "externally_connectable": {
-    "matches": ["https://*/*"]
+    "default_title": "Shwmae WebAuthn relay"
   },
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'self'"
